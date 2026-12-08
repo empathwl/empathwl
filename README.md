@@ -27,7 +27,7 @@ movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & 
 ‎ ‎‎‎
 <br>
 
-<img src="https://media.discordapp.net/attachments/1371371661416202315/1579742455140712469/Untitled583_20261208191218.png?ex=6b18f14f&amp;is=6b179fcf&amp;hm=3813c53c83efc6ebbf6d5b3214e61e6e1879834a23c077e02ad9d7e0a1af9d42&amp;format=webp&amp;quality=lossless&amp;width=2048&amp;height=913" alt="Image>" alt="Image" width="170"/>
+<img src="https://media.discordapp.net/attachments/1371371661416202315/1579742455140712469/Untitled583_20261208191218.png?ex=6b18f14f&amp;is=6b179fcf&amp;hm=3813c53c83efc6ebbf6d5b3214e61e6e1879834a23c077e02ad9d7e0a1af9d42&amp;format=webp&amp;quality=lossless&amp;width=2048&amp;height=913" alt="Image>" alt="Image" width="200"/>
 
 <br>
 <br>

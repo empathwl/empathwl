@@ -10,7 +10,7 @@
 
 <i>“Always the detective.”</i>
 
-<i>“Ever the scout.”</i>
+<i>“Ever the boy scout.”</i>
 
 <br>
 
@@ -20,7 +20,7 @@
 <br>
 
 <!-- STATUS -->
-movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & ‎  ‎ tired ‎ ‎ 24/7 ‎ ‎‎ ‎ ‎ ੯‧̀͡⬮
+movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ **&** ‎  ‎ tired ‎ ‎ **24/7** ‎ ‎‎ ‎ ‎ ੯‧̀͡⬮
 
 <!-- QUOTE -->
 ‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎ ;  ‎ ‎ ‎ ‎ ‎‎ <i>“ I think of Dick , Tim ... Jason ... Damian . Legacy . My sons . "</i> ‎‎ ‎

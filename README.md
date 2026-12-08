@@ -38,5 +38,5 @@ movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & 
 <br>
 
 <div align="center">
-  <img src="https:/media.discordapp.net/attachments/1371371661416202315/1579727878063390780/32469FB7-2DC0-40EA-925F-63C083BE5695.gif?ex=6b18e3bc&is=6b17923c&hm=5ce52a3110af20b1ce3bfaef55c5a6962da7beeecf554a23cf30f7ab0316d04b" width="200">
+  <img src="https:/media.discordapp.net/attachments/1371371661416202315/1579727878063390780/32469FB7-2DC0-40EA-925F-63C083BE5695.gif?ex=6b18e3bc&is=6b17923c&hm=5ce52a3110af20b1ce3bfaef55c5a6962da7beeecf554a23cf30f7ab0316d04b" width="500">
 </div>

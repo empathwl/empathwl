@@ -10,10 +10,10 @@
 <br>
 <br>
 
-<i>“Batman's quote goes here.”</i>
+<i>“Always the detective.”</i>
 
 <br>
 
-<i>“Superman's quote goes here.”</i>
+<i>“Ever the boy scout.”</i>
 
 </div>

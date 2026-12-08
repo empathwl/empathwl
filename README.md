@@ -28,17 +28,11 @@
 
 <div align="center">
 <!-- DIVIDER -->
-───────────────────── ‎ ‎ ‎ ‎
-
-
-<br>
-<br>
-<br>
 
 <!-- STATUS -->
-kghn ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ busy ‎ ‎ ‎and ‎ tired ‎ ‎ 25/8 ‎ ‎‎ ‎ ‎ ໒꒱
+movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & ‎  ‎ tired ‎ ‎ 24/7 ‎ ‎‎ ‎ ‎ ੯‧̀͡⬮
 
-‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎· · · · ‎ ‎ ‎ ‎ ‎‎ as long as i'm here, you're the strongest . ‎‎ ‎ ‎ ‎‎‎
+‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎  :  ‎ ‎ ‎ ‎ ‎‎ as long as i'm here, you're the strongest . ‎‎ ‎ ‎ ‎‎‎
 
 
 <br>

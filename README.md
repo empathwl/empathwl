@@ -1,12 +1,9 @@
 <br>
-<br>
-<br>
 
 <div align="center">
 <img src="https://img.shields.io/badge/義-GOTHAM-F6C935?style=flat&labelColor=000000">
 </div>
 
-<br>
 <br>
 <br>
 
@@ -19,8 +16,6 @@
 </div>
 
 <br>
-<br>
-
 
 <div align="center">
 
@@ -29,7 +24,6 @@
 
 </div>
 
-<br>
 <br>
 
 <div align="center">

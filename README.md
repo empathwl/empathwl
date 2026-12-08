@@ -12,17 +12,15 @@
 
 <div align="center">
 
-<i>“Always the detective.”</i>
+<i>“Always the **detective**.”</i>
 
-<br>
-
-<i>“Ever the boy scout.”</i>
+<i>“Ever the **boy scout**.”</i>
 
 </div>
 
 <br>
 <br>
-<br>
+
 
 <div align="center">
 
@@ -33,18 +31,22 @@
 
 <br>
 <br>
-<br>
 
 <div align="center">
 <!-- DIVIDER -->
-─────── ‎ ‎
+───────────────────── ‎ ‎ ‎ ‎
+
 
 <br>
 <br>
 <br>
 
 <!-- STATUS -->
-empathwl · 17 · m
+kghn ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ busy ‎ ‎ ‎and ‎ tired ‎ ‎ 25/8 ‎ ‎‎ ‎ ‎ ໒꒱
+
+‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎· · · · ‎ ‎ ‎ ‎ ‎‎ as long as i'm here, you're the strongest . ‎‎ ‎ ‎ ‎‎‎
+
+
 <br>
 
 <!-- SECOND QUOTE -->

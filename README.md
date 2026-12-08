@@ -8,9 +8,9 @@
 
 <div align="center">
 
-<i>“Always the **detective**.”</i>
+<i>“Always the detective.”</i>
 
-<i>“Ever the **boy scout**.”</i>
+<i>“Ever the scout.”</i>
 
 </div>
 
@@ -41,4 +41,3 @@ movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & 
 <i>“meow.”</i>
 
 <br><br>
-

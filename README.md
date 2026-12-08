@@ -32,12 +32,7 @@
 <!-- STATUS -->
 movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ & ‎  ‎ tired ‎ ‎ 24/7 ‎ ‎‎ ‎ ‎ ੯‧̀͡⬮
 
-‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎  :  ‎ ‎ ‎ ‎ ‎‎ as long as i'm here, you're the strongest . ‎‎ ‎ ‎ ‎‎‎
-
-
-<br>
-
 <!-- QUOTE -->
-<i>“meow.”</i>
+‎ ‎ ‎ ‎ ‎ ─────── ‎ ‎ ‎‎ ‎ ‎‎ ‎ ;  ‎ ‎ ‎ ‎ ‎‎ <i>“I think of Dick, Tim ... Jason ... Damian. Legacy. My sons ."</i> ‎‎ ‎ ‎ ‎‎‎
 
-<br><br>
+

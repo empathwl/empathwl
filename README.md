@@ -3,7 +3,7 @@
 <br>
 
 <div align="center">
-<img src="https://img.shields.io/badge/義-GOTHAM-F6C935?style=flat&labelColor=000000">
+  <img src="https://img.shields.io/badge/義-5,343-539ED1?style=flat&labelColor=7D848A">
 </div>
 
 <br>

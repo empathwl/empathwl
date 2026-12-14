@@ -36,14 +36,17 @@ movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ **
  ‎ ‎ ‎‎ ‎ ‎ ‎ ‎[#supershit](https://vt.tiktok.com/ZSsKgEfC5/)
 ‎ ‎ ‎ ‎ ‎
 <br>
-<br>
 
 <details>
 <summary> important info b4 int</summary>
   
 <br>
 
-respect goes both ways : i'm a **multishipper** but it doesn't automatically mean i am shipping my character with yours (unless we both agree) , but it doesn't give you an excuse to hate on me for what i like when i share my interests . i am open and do not judge quickly . thank you 4 reading ! <3
+respect goes both ways : i'm a **multishipper** but it doesn't automatically mean i am shipping my character with yours because i don't force ship (unless we both are comfortable) , but it doesn't give you an excuse to hate on me for what i like when i share my interests . i am open and do not judge quickly . thank you 4 reading ! <3
+
+<br>
+
+slightly targeted due to experiences i've had so far with topics about "ships" . i really don't care what people like because it will not affect me .
 
 </details>
 

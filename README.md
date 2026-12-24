@@ -36,7 +36,7 @@ movie ‎ ‎‎pilled ‎‎ ‎‎ , ‎‎ usually ‎ ‎ ‎afk ‎  ‎ **
 ‎ ‎ ‎ ‎ ‎
 <br>
 
-pfp by [@70smusic](https://github.com/70smusic) </3
+pfp and rentry by [@70smusic](https://github.com/70smusic) </3
 
 <br>
 
